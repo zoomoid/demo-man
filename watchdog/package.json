@@ -13,7 +13,7 @@
     "axios": "^1.21.1",
     "chokidar": "^6.0.0",
     "js-yaml": "^5.5.0",
-    "music-metadata": "^12.7.0",
+    "music-metadata": "^13.0.1",
     "winston": "^3.19.0"
   },
   "devDependencies": {
